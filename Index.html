@@ -1,0 +1,81 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Contact Me</title>
+    <!-- Load Tailwind CSS for styling -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Simple smooth transition for hover effects */
+        .contact-link {
+            transition: transform 0.2s ease-in-out, box-shadow 0.2s ease-in-out;
+        }
+        .contact-link:hover {
+            transform: translateY(-4px);
+            box-shadow: 0 10px 15px -3px rgb(0 0 0 / 0.1), 0 4px 6px -4px rgb(0 0 0 / 0.1);
+        }
+    </style>
+</head>
+<body class="bg-gray-100 font-sans">
+    <div class="container mx-auto max-w-lg min-h-screen flex items-center justify-center p-4">
+        
+        <div class="bg-white w-full rounded-2xl shadow-xl p-8 md:p-12">
+            
+            <!-- Profile Section -->
+            <div class="flex flex-col items-center text-center">
+                <!-- Placeholder for a profile picture -->
+                <div class="w-24 h-24 rounded-full bg-gray-300 mb-4 flex items-center justify-center">
+                    <span class="text-gray-500">Avatar</span>
+                </div>
+                <h1 class="text-3xl font-bold text-gray-800">Your Name Here</h1>
+                <p class="text-gray-600 mt-2">Welcome! Here are the best ways to get in touch or learn more.</p>
+            </div>
+
+            <!-- Links Section -->
+            <div class="flex flex-col space-y-5 mt-10">
+
+                <!-- How to add a link:
+                    1. Change the `href` attribute to your URL.
+                    2. Change the text inside the `<a>` tag (e.g., "My Website").
+                    3. You can copy/paste this whole block to add more links.
+                -->
+
+                <!-- Placeholder Link 1 -->
+                <a href="#" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="contact-link w-full bg-blue-500 text-white text-center font-semibold py-3 px-5 rounded-lg text-lg">
+                    My Website
+                </a>
+
+                <!-- Placeholder Link 2 -->
+                <a href="#" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="contact-link w-full bg-green-500 text-white text-center font-semibold py-3 px-5 rounded-lg text-lg">
+                    Contact via App (e.g., WhatsApp)
+                </a>
+
+                <!-- Placeholder Link 3 -->
+                <a href="#" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="contact-link w-full bg-gray-800 text-white text-center font-semibold py-3 px-5 rounded-lg text-lg">
+                    Join Community (e.g., Telegram)
+                </a>
+
+                <!-- Placeholder Link 4 -->
+                <a href="#" 
+                   target="_blank" 
+                   rel="noopener noreferrer"
+                   class="contact-link w-full bg-purple-500 text-white text-center font-semibold py-3 px-5 rounded-lg text-lg">
+                    Other Social Media
+                </a>
+
+            </div>
+        </div>
+
+    </div>
+</body>
+</html>
